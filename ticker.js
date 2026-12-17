@@ -5,7 +5,7 @@
   if (document.getElementById("fl-deals-bar")) return;
   var DEALS = [
     { n: "FundedNext", t: "Use code LEDGER", u: "/go/fundednext.html", c: "#34d399" },
-    { n: "Earn2Trade", t: "Use code LEDGER", u: "/go/earn2trade.html", c: "#22b8cf" },
+    { n: "Earn2Trade", t: "Check price at checkout", u: "/go/earn2trade.html", c: "#22b8cf" },
     { n: "Alpha Futures", t: "View offer", u: "/go/alphafutures.html", c: "#fbbf24" },
     { n: "TradeDay", t: "View offer", u: "/go/tradeday.html", c: "#a78bfa" },
     { n: "FTMO", t: "View offer", u: "/go/ftmo.html", c: "#fb7185" },
